@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+        .container {
+            display: flex;
+            height: 100vh;
+        }
+
+        .left {
+            width: 40%;
+            background: #111;
+            color: white;
+            padding: 50px;
+        }
+
+        .right {
+            width: 60%;
+            padding: 50px;
+            background: #f5f5f5;
+        }
+
+        .name {
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        .job {
+            margin-top: 10px;
+            color: #aaa;
+        }
+
+        .bio {
+            font-size: 22px;
+            color: #444;
+            line-height: 1.6;
+            
+            .bio-content {
+                display: flex;
+                align-items: center;
+                gap: 20px;
+
+        
+.bio-img{
+    width: 150px;
+    border-radius: 10px;
+
+        }
+        img {
+            width: 120px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left">
+        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMQEBISEhISDxUVFhEWGA8YFRAQEBEVFRUXGBcRFxYYHTQgGRomGxYWITEhJikrMC4uFx8zODMvNygtLisBCgoKDg0OGxAQGi0lICYrLS8tLS0tLy0rLS0rLS0tLS8tLS4rLSstLS0tLS0tLy0tMC0vLSsrLS0vKy0rLS0tLf/AABEIAOEA4QMBIgACEQEDEQH/xAAcAAEAAgMBAQEAAAAAAAAAAAAABAcDBQYCAQj/xABCEAACAQICBwUEBgkCBwAAAAAAAQIDEQQhBQYSMUFRYQcicYGREzKhsRRSYsHR8CNCU2NygpKisjNDJXOzwtLh8f/EABkBAQADAQEAAAAAAAAAAAAAAAABAgQDBf/EACMRAQEAAgIDAAIDAQEAAAAAAAABAhEDBBIhMUFhIlFxgUL/2gAMAwEAAhEDEQA/ALxAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAeJ1FHe0jDPGx4XfwCLZEkEGWOfBL4s8fTJdPQnSPKNiDXfTJdPQ9LHPil8UNHlE8EWONXFNfEz06qluafzI0ncewAEgAAAAAAAAAAAAAAAAAAAAAARMRi7ZR9fwCLdM9Wso7/TiQquLk93dXx9TA3ffmfC2lLlRsA81KiinKTUYpXcm0opc23uJVegcZpjtEw9JuNGMsTL61/Z0v6mrvyVupzdftGxcn3Y0Ka5bE5Pzbl9xxy7GE/Lvj1eTL8LXBUtPtExq3+wl0dOS/wAZI3Oju0uLaWIoOP26b2l47Es7ebInZwqcupyT8LBBD0XpSjiobdGpGouNvei+UovOL8UTDvLL8Z7LPVZ6WKlHquT/ABJlHEKXR8jWAjSZlY3IIOHxfCXr+JOTKukuwABIAAAAAAAAAAAAAAETG17d1ef4BFunjFYm+Ud3F8+hEALuVuwA81KiinKTUVFNuTySSV230sBC03pilg6Tq1XZblFZznLhGK5/IqHWPWWtjpd97FNPu0It7C6y+tLq/JI861adljcQ6mapxvGnD6sL+819aW9+S4GnPO5ua53U+PU6/XmE3foADO1AAAkYDHVKFRVKU5U5r9ZcVya3NdHkW3qfrVHHQ2ZJU68VeUF7s1+0h05rh6Mpwz4HGToVIVab2Zwd4vryfNNZNcmdeLluF/TjzcM5J+36ABB0JpOOLw9OtDJTWcd+zJZSh5NMnHqS7m48eyy6oSMLiNnJ7vkRwCXTcpggYOvbuvdw/AnlK6y7AAEgAAAAAAAAAAx16mzG/wCbmrbvmZ8bUvK3BfMjlo55X2AAlUOM7TtLeyw0aEXaVdu/SnG216txXhtHZlM6+6Q9vj6tneNO1KP8nvf3uZw7Gfjh/rR1cPLk/wAc8ADzXrAAAAHyUrK7A+gm4XRNSdSFJJ+1naThuVKNrra5O3efK8VvuiCmBYXZRpHvVsO3k0qsV1Voz+cPRljFF6s6R+jYujVvaKklL+Cfdk/JO/kXoej1st4a/p5fbw1nv+wAGhlDZYSrtR6rf+JrTLhqmzJctzIqcbqtoACrqAAAAAAAAHirPZTfI9kXHytG3N/L8oIqA2AC7kAADHiKypwlN7oRlJ+EU2/kfn2dRyblLOUm5N823dv1ZeGts9nAYp/uai9YtfeUcYe3fcj0OlPVoAeqdNyajFOTe6KTlJ+CRkbnkG5wequLq7qTpr61Rqml5PvfA6TRuocI516jqfu4XhDwcveflYbHE4LB1K09ilCVSXJLd1b3RXV2Olw+r30aUE1HE4uWdOgs6FBft6je+3C9lfcnvO3p4VUoezoQhRXNRVo9dn9aXj8dz94PBQpJ7N3KTvKo3tVKj5ylx8Ny3JJEbTpC0DoSOGjJt+0qzzqVnvk3m0ul/XeVVicO6U505b4SlF/yuxdRwvaBoa0vpUFk7RqLk90Z+eS8lzEo4tl56r4t1sFh6jd26cU3zlHuyfrFlGFydni/4bQv++/60zX1L/Kz9MXdn8Jf26MAG95oAANphp7UV6ehlIWj5b15k0rXWX0AAhIAAAAAEHSDzS6fP/4TjXY73/JExXL4jgAs5gAA0+uCvgMV/wAqb9FcpAvfWGnt4PEx50ay/skUSo5XMPbn8o9HpX+N/wBfaNGVScKVNXnOSjFcLvi+nHyLa0FoWnhKajBXk0tuq136j+5clwOG7OcKqmMqVHn7KDt0lN7Kf9Kn6llmPL+m2AAKrAAQQGv1gw3tcLWgrJuDs3uTWafqjYGHG/6VT+GXyZPw+qg0hg5UKjhKzaUXdbmpK6fxLm1Po7GAwq50oS/r7/8A3FO6arOrXqNZ5qC/lSgvl8S96FJQhGC3RjGK8Iq33G3qT3aw96+pHsAG55wAAJGBff8AFM2Jq8L78fzwNoVrph8AAQsAAAAABrsd7/kjYkDSC7yfT8/MmK5fEUAFnMAAGLFQ2oTj9aMl6qxQkXdK9t6633fgX/KainJuySbb5JZtn56cru6uuS4pcEY+3+G/pf8Ar/jsOzOXfxa4r2Pmk6v3s7sq7ULGeyxyi91WModNr3ov1i1/MWmYsvrdjPTyD0Cu06fD4egNmnkiaXrqnQqze5Qk/gTTje0bS6p0o4ePv1FeX2YXtn4u68mTPdL6cnolbVWgnntVaV+u1NK9vO/5yvZSufnujUlBxcXZxcZLleLTT9Ui/dH4uNelTqw92pGM102le3it3kb+rZ7jz+5jfVSAAa2EAAGXC+/E2hrcEu+ul/z8TZFa6YfAAELAAAAAARdIRyT5P5ko8VobUWhEX41IALuQAAOW7RNLrD4OVNO0694JcVD/AHJeFnbxkioS79I6JwynPGYiPtXTg2nN7UKUILatGHu77u7u7spTE13UnOo1ZzlKbXBOTba+Jg7UvluvS6dnjqME5OLjOL2ZRaalxTTun5MuHQWlY4uhCrGybylH6k170fw6NFQnUdmdZxqYiPDZpu3C6clfxzMt+Nk+rGB8jJPcfSiwAG7AYcbi4Uac6tR7MYJtv7lzb3JdSmtJY+WKxE608tp5R3qMVlGHkvjfmd52i174Oy3OpTXzf3Fe0o2RfH5tXKe9PfiW3qRh8RhU8LXhtU850cRB7dJp5yhdZx+stpLe+hUhcHZ7pZYjBxg336Fqclx2Uv0cv6cvGLNPW15snb34fp04APQeYAACZo+ObfkTTDhIWguufqZitdZPQACEgAAAAAAANbjKezLo8/xMBs8TS2o9eBrC0cspqgMOMxdOjCVSrONKEd85NRivN8ehwGl+1Okm44ak6n76peEOjjBd6Xnsi3UMcbbqM3afp1KKwcHnLZlVtwis40/Fuz8EuZW4qY11pznJucpNylN75Ng8zlyuWW69jhwxxw1A6vs4oZYipwbhFeKvJ/5RORrSsvHI77UGa+iOPGNSd+t0nf428jnZfG11xs85HSxk1uMyxD4r7jADht2slZ3iehinNveeQNkkaHXejtYOX2Z0peW0ov8AyK+LK1pqqODrX4pR85NIrU64y+O3LOzy0He6laIxFFUcZh5Rr06icauHv7OpZSako3ezJpq6ba5cTgibgdZ8XgrKhVcYXbdKSjOm34NXV+jR34JLn7Z+xvw9L6BWOhu1bNRxVC269Wk3l1dOT3eEn4FhaL0pRxVNVKFSNWD4rfF/VknnF9Gent5NliYZKFPakl6+BjNhg6Wyrve/kRTGbqSACrqAAAAAAAAAAAaXWXFwwlCriZqThTjtSUVtSfBWXV2zeS3vK5ujzUgpJxklJNNOLSaaeTTT3oIs2/Mes2sdbH1duq7RTexQT/R0l05y5yeb6LJag7vtI1DlgJuvQTlhZPdm3hm37kvsX3S8nwb4anDaaQt17qZPxE3CQtHxzMrdjFUrxj16IgYqvJ8bLkYJx5cmW3oXlx48fFsEru78kdh2f1+/Wp84xn4bLs3/AHI5CErpPmkzo9QNIfR9I4eTdoyk6cvCorJf1bJqvDLh4MuPNZn5rAB2tbRdGebpx8V3X8CLLV6i/rrwa+9GK9TP8abp3cL9lcoDqo6u0lxm/NfciTR0RRjupp+N5fMTqZ/nRe7xz5tUmv1e1GlD682/FQX4yRw6Z2nazpD2mP8AZr3aEIxtylLvS+Dh6HFGzHgkw8KxZc9vJ5x6MeIheL9fQh4fGu7vms7c0ToTT3O5kywy47trx5MeTHTWE7QumK2DqqrQnsSyut8Ki+pOPFfLhZkSvDZk0dNqHqZU0nVu708PB/pK3F/uqfOb57op3fBP0JdzcedlNXVXJqXpeOkcPHEKLhm4yg72U471GX60evlk7pdQYMBg6dCnClSgqcIJRjBbkl+d5nJ2rJoAASAAAAAAAAAAAAAPNWmpRcZJSjJNOLScZJ5NNPeimtfOzCdFyr4CLqU83LCq7qU+bp8Zx+zvXC+5XOAPyV+f/R4qLI/ROt3Z9hdIXqW+j13/AL8Eu8/3kN0/HJ9SntZNRMbgbudJ1qSv+npXqQtzkrbUMuat1YGlwErwXS6/PqSYyaaadmmmnyazTNbo+qk3Fvfaz4GxA/SOrukVisLRrL9eEW1yds4+TujYlZ9jemLwq4WTzg9uC+zL3kvCWf8AOizABixVdU4SnJ2UU23wSS3mU4ftY0x7HB+xi+/Xex12N834Wy/nQFPaTxrxFarWlvqTlO3JN5R8lZeRCxM7Qk+nzyMhC0hV/VW/e+gEWksjIpWzvbruN1q5qji8fb2FFuH7ed6dBddtrveEU2W/qj2Y4bBuNSvbF1lZpyVqNN8403va+tK+66sBwupPZ3Wx7hWxW1Qw+9K2zWrrlFfqx+083w33V34HB06FOFKlCNOEFaMIqyS/PEzgiST4m233QAEoAAAAAAAAAAAAAAAAAAAAAHM6e1CwGNblVw8YTeftad6NRvm3HKT/AIkzk8d2RW/0MU3yjVgm34zhb/EtIAVBofUjSOAxNOvCFKsou0lCqk5QeUl+kUc7ZrqkW7BtpXVnyPQA+NlW636qaQ0ji5TVOFKnHuU9upGzjxnaF2rvzskWmAKpwHZHN/6+KjHnGnByflOf/izqNCdm+j8K1JUfpE/2tZ+2d+ey+4n1UUdcAPiVsll0PoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB//Z">
+
+
+        <div class="name">Yasmine Haj Ali</div>
+        <div class="job">Physiotherapy student</div>
+    </div>
+
+    <div class="right">
+        <div class="bio">
+            hi let me introduce my self ,my name is yasmine haj ali i'm 20 years old i still live with my family ,i am a physiotherapy student in UPSAT sousse also i am a fencer in the Tunisian national team.  
+            <a href="https://fie.org/athletes/55642" target="_blank">visit my profile in the federation international d'escrime</a>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaJyDNVY_HECrGY6lGQRyVONk6nKJlGe-zqw&s">   </div>
+    </div>
+
+</div>
+
+</body>
+</html>
